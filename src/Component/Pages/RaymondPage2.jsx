@@ -49,7 +49,7 @@ function RaymondPage2() {
       <Header></Header>
       <main className="pt-16  overflow-x-hidden">
         <section className="py-8">
-          <div className="max-w-7xl mx-auto px-4 md:px-8 py-6">
+          <div className="max-w-7xl mx-auto px-4 md:px-8 py-4">
             <motion.div
               initial="hidden"
               animate="visible"
@@ -63,9 +63,11 @@ function RaymondPage2() {
                     Welcome to Raymond Support Desk
                   </h1>
                   <div className="mt-[20px] md:mt-[62px]  ">
-                    <h2 className="text-[#EC1A3B] font-medium text-[15px] text-center md:text-left">
-                      Raise a ticked
-                    </h2>
+                    <Link to="/">
+                      <h2 className="text-[#EC1A3B] font-medium text-[15px] text-center md:text-left transition-transform duration-300  easy-in-out hover:translate-x-2 hover:bg-[#EC1A3B26] hover:px-4   w-full lg:w-[449px] h-[37px] flex items-center justify-center md:justify-start ">
+                        Raise a ticked
+                      </h2>
+                    </Link>
                   </div>
                   {/* Raise  ticket Active */}
                   <motion.div
@@ -74,11 +76,13 @@ function RaymondPage2() {
                     animate="visible"
                     className="mt-[16px] md:mt-[17px]"
                   >
-                    <h2 className="arrow-shape w-full lg:w-[449px] h-[37px] bg-[#EC1A3B] text-white flex items-center justify-center md:justify-start font-medium text-[15px]  transition-transform duration-300 easy-in-out hover:translate-x-2">
-                      <span className="px-0 md:px-4 font-medium text-[15px] ">
-                        Raised Ticket
-                      </span>
-                    </h2>
+                    <Link to="/raymond-page2">
+                      <h2 className="arrow-shape w-full lg:w-[449px] h-[37px] bg-[#EC1A3B] text-white flex items-center justify-center md:justify-start font-medium text-[15px]  transition-transform duration-300 easy-in-out hover:translate-x-2">
+                        <span className="px-0 md:px-4 font-medium text-[15px] ">
+                          Raised Ticket
+                        </span>
+                      </h2>
+                    </Link>
                   </motion.div>
                 </div>
               </motion.div>

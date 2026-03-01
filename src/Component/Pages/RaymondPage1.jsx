@@ -87,8 +87,8 @@ function RaymondPage1() {
               {/* Left */}
               <motion.div variants={leftVariant}>
                 <div className="">
-
                   {/* Welcome Heading */}
+
                   <h1 className="text-[18px] md:text-[22px]  font-bold text-[#EC1A3B] md:text-left text-center">
                     Welcome to Raymond Support Desk
                   </h1>
@@ -100,22 +100,25 @@ function RaymondPage1() {
                     animate="visible"
                     className="mt-[20px] md:mt-[29px]"
                   >
-                    <h2
-                      
-                      className="arrow-shape w-full lg:w-[449px] h-[37px] bg-[#EC1A3B] text-white flex items-center justify-center md:justify-start font-medium text-[15px]  transition-transform duration-300 easy-in-out hover:translate-x-2"
-                    >
-                      <span className="px-0 md:px-4 font-medium text-[15px] ">
-                        Raise a ticket
-                      </span>
-                    </h2>
+                    <Link to="/">
+                      <h2 className="arrow-shape w-full lg:w-[449px] h-[37px] bg-[#EC1A3B] text-white flex items-center justify-center md:justify-start font-medium text-[15px]  transition-transform duration-300 easy-in-out hover:translate-x-2">
+                        <span className="px-0 md:px-4 font-medium text-[15px] ">
+                          Raise a ticket
+                        </span>
+                      </h2>
+                    </Link>
                   </motion.div>
 
                   {/* Raise  ticket */}
 
-                  <div className="mt-[16px] px-0 md:px-4 ">
-                    <h2 className="text-[#EC1A3B] font-medium text-[15px] text-center md:text-left">
-                      Raised Ticket
-                    </h2>
+                  <div className="group mt-[16px] ">
+                    <Link to="/raymond-page2">
+                      <h2 className="text-[#EC1A3B] font-medium text-[15px] text-center md:text-left transition-transform duration-300  easy-in-out hover:translate-x-2 hover:bg-[#EC1A3B26] hover:px-0   w-full lg:w-[449px] h-[37px] flex items-center justify-center md:justify-start">
+                        <span className="px-0 md:px-4 font-medium text-[15px] ">
+                          Raised Ticket
+                        </span>
+                      </h2>
+                    </Link>
                   </div>
                 </div>
               </motion.div>
