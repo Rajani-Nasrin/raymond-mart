@@ -11,10 +11,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faBars,
   faXmark,
-  faArrowRightFromBracket,
-  faHouse,
-  faBagShopping,
-  faBookOpen,
+ 
 } from "@fortawesome/free-solid-svg-icons";
 
 import { Link, useNavigate } from "react-router-dom";
@@ -41,7 +38,7 @@ const goToSection = (section) => {
             <div className=" flex items-center justify-center bg-white rounded-full  relative z-50 ">
               <Link to="/">
                 {" "}
-                <img src={logo} alt="Logo" className="h-[60px] w-auto " />
+                <img src={logo} alt="Logo" className="h-[42px] md:h-[48px] w-auto object-contain" />
               </Link>
             </div>
 
