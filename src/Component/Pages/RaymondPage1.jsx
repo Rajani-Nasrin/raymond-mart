@@ -1,64 +1,74 @@
-import React, { useState,useRef } from 'react'
-import Header from '../Header'
-import RaymondLeft from './RaymondLeft'
+import React, { useState, useRef } from "react";
+import Header from "../Header";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import {Helmet} from "react-helmet"
-import {motion} from "framer-motion"
-import { toast } from 'react-toastify';
-
-import {
-  
-  faXmark,
-
-} from "@fortawesome/free-solid-svg-icons";
-import { useNavigate } from 'react-router-dom';
+import { Helmet } from "react-helmet";
+import { motion } from "framer-motion";
+import { toast } from "react-toastify";
+import "./custom.css";
+import { Link } from "react-router-dom";
+import { faXmark } from "@fortawesome/free-solid-svg-icons";
+import { useNavigate } from "react-router-dom";
 
 function RaymondPage1() {
-const [fileName, setFileName ] = useState(null);
-const fileInputRef = useRef(null);
-const [docName, setDocName] = useState(null);
-const docInputRef = useRef(null);
-const navigate = useNavigate();
-const [businessType, setBusinessType] = useState("");
+  const [fileName, setFileName] = useState(null);
+  const fileInputRef = useRef(null);
+  const [docName, setDocName] = useState(null);
+  const docInputRef = useRef(null);
+  const navigate = useNavigate();
+  const [businessType, setBusinessType] = useState("");
 
-// Form submit 
+  // Form submit
 
-const handleSubmit = (e) => {
-  e.preventDefault();
+  const handleSubmit = (e) => {
+    e.preventDefault();
 
-  const selected = document.querySelector('input[name="businessType"]:checked');
+    const selected = document.querySelector(
+      'input[name="businessType"]:checked',
+    );
 
-  if (!selected) {
-    toast.error("Please select a business type!");
-    return;
-  }
+    if (!selected) {
+      toast.error("Please select a business type!");
+      return;
+    }
 
-  toast.success("Form submitted successfully!");
+    toast.success("Form submitted successfully!");
 
-  setTimeout(() => {
-    navigate("/raymond-page2");
-  }, 800);
-};
+    setTimeout(() => {
+      navigate("/raymond-page2");
+    }, 800);
+  };
 
-// Animation
+  // Animation
 
- const leftVariant = {
-   hidden: { x: "-100%", opacity: 0 },
-   visible: {
-     x: 0,
-     opacity: 1,
-     transition: { duration: 0.8, ease: "easeOut" },
-   },
- };
+  const leftVariant = {
+    hidden: { x: "-100%", opacity: 0 },
+    visible: {
+      x: 0,
+      opacity: 1,
+      transition: { duration: 0.8, ease: "easeOut" },
+    },
+  };
 
- const rightVariant = {
-   hidden: { x: "100%", opacity: 0 },
-   visible: {
-     x: 0,
-     opacity: 1,
-     transition: { duration: 0.8, ease: "easeOut" },
-   },
- };
+  const rightVariant = {
+    hidden: { x: "100%", opacity: 0 },
+    visible: {
+      x: 0,
+      opacity: 1,
+      transition: { duration: 0.8, ease: "easeOut" },
+    },
+  };
+    const activeVariant = {
+      hidden: { x: "-60%", opacity: 0 },
+      visible: {
+        x: 0,
+        opacity: 1,
+        transition: {
+          delay: 0.8,
+          duration: 0.5,
+          ease: "easeOut",
+        },
+      },
+    };
 
   return (
     <>
@@ -76,15 +86,44 @@ const handleSubmit = (e) => {
             >
               {/* Left */}
               <motion.div variants={leftVariant}>
-                <RaymondLeft></RaymondLeft>
-              </motion.div>
+                <div className="">
 
+                  {/* Welcome Heading */}
+                  <h1 className="text-[22px]  font-bold text-[#EC1A3B] md:text-left text-center">
+                    Welcome to Raymond Support Desk
+                  </h1>
+
+                  {/* Raise a ticket Button */}
+                  <motion.div
+                    variants={activeVariant}
+                    initial="hidden"
+                    animate="visible"
+                    className="mt-[20px] md:mt-[29px]"
+                  >
+                    <h2
+                      
+                      className="arrow-shape w-full lg:w-[449px] h-[37px] bg-[#EC1A3B] text-white flex items-center justify-center md:justify-start font-medium text-[15px]  transition-transform duration-300 easy-in-out hover:translate-x-2"
+                    >
+                      <span className="px-0 md:px-4 font-medium text-[15px] ">
+                        Raise a ticket
+                      </span>
+                    </h2>
+                  </motion.div>
+
+                  {/* Raise  ticket */}
+
+                  <div className="mt-[16px] px-0 md:px-4 ">
+                    <h2 className="text-[#EC1A3B] font-medium text-[15px] text-center md:text-left">
+                      Raised Ticket
+                    </h2>
+                  </div>
+                </div>
+              </motion.div>
 
               {/* Right */}
 
               <motion.div className="" variants={rightVariant}>
                 <form onSubmit={handleSubmit} className="space-y-6">
-
                   {/* Business Type */}
 
                   <div className="md:mt-[107px] lg:mt-[67px]">
@@ -93,7 +132,6 @@ const handleSubmit = (e) => {
                     </label>
 
                     <div className="flex gap-[10px]">
-
                       {/* Suiting */}
 
                       <label className="flex-1 md:flex-none  md:w-[59px] cursor-pointer">
@@ -168,7 +206,7 @@ const handleSubmit = (e) => {
                   </div>
 
                   {/* Upload Image */}
-                  
+
                   <div className="mt-[24px]">
                     <label className="block mb-[13px] font-medium text-[#EC1A3B] text-[11px]">
                       Upload Image
@@ -318,4 +356,4 @@ const handleSubmit = (e) => {
   );
 }
 
-export default RaymondPage1
+export default RaymondPage1;

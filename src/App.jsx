@@ -16,7 +16,7 @@ function App() {
 
 
 
-<ToastContainer position="top-right" autoClose={2000} />
+<ToastContainer style={{marginTop: "70px"}} position="top-right" autoClose={2000} />
   
 
     </>
