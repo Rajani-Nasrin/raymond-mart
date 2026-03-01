@@ -78,7 +78,7 @@ function RaymondPage1() {
       <Header></Header>
       <main className="pt-16 overflow-x-hidden">
         <section className="py-8">
-          <div className="max-w-7xl mx-auto px-4 md:px-8 py-6">
+          <div className="max-w-7xl mx-auto px-4 md:px-8 py-4">
             <motion.div
               initial="hidden"
               animate="visible"
@@ -89,7 +89,7 @@ function RaymondPage1() {
                 <div className="">
 
                   {/* Welcome Heading */}
-                  <h1 className="text-[22px]  font-bold text-[#EC1A3B] md:text-left text-center">
+                  <h1 className="text-[18px] md:text-[22px]  font-bold text-[#EC1A3B] md:text-left text-center">
                     Welcome to Raymond Support Desk
                   </h1>
 

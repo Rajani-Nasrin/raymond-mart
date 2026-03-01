@@ -59,7 +59,7 @@ function RaymondPage2() {
               <motion.div variants={leftVariant}>
                 <div className="">
                   {/* Welcome Heading */}
-                  <h1 className="text-[22px]  font-bold text-[#EC1A3B] md:text-left text-center">
+                  <h1 className="text-[18px] md:text-[22px]  font-bold text-[#EC1A3B] md:text-left text-center">
                     Welcome to Raymond Support Desk
                   </h1>
                   <div className="mt-[62px]  ">
