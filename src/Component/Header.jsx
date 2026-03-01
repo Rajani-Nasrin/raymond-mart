@@ -38,7 +38,11 @@ const goToSection = (section) => {
             <div className=" flex items-center justify-center bg-white rounded-full  relative z-50 ">
               <Link to="/">
                 {" "}
-                <img src={logo} alt="Logo" className="h-[42px] md:h-[48px] w-auto object-contain" />
+                <img
+                  src={logo}
+                  alt="Logo"
+                  className="h-[42px] md:h-[48px] w-auto object-contain"
+                />
               </Link>
             </div>
 
@@ -112,7 +116,7 @@ const goToSection = (section) => {
 
         {/* Mobile Overlay */}
         <div
-          className={`fixed inset-0 transition-opacity duration-300 lg:hidden ${
+          className={`fixed inset-0 transition-opacity duration-300 lg:hidden   ${
             isOpen ? "opacity-100 visible" : "opacity-0 invisible"
           }`}
           onClick={() => setIsOpen(false)}
@@ -120,12 +124,12 @@ const goToSection = (section) => {
 
         {/* Mobile Slide Menu */}
         <div
-          className={`fixed top-[75px] left-0 w-[280px] bg-white shadow-sm transform transition-transform duration-300 h-full z-[999] lg:hidden ${
+          className={`fixed top-[71px] left-0 w-[280px] bg-white shadow-md transform transition-transform duration-300 h-full z-[999] lg:hidden ${
             isOpen ? "translate-x-0" : "-translate-x-full"
           }`}
         >
           {/* Close */}
-          <div className="flex justify-end px-8">
+          <div className="flex justify-end px-8 ">
             <button
               onClick={() => {
                 setIsOpen(false);
@@ -184,7 +188,7 @@ const goToSection = (section) => {
                   className="h-[22px] w-[22px] transition-transform duration-300 hover:scale-105 object-contain"
                 />
                 <span className="text-[#EC1A3B] font-bold text-[15px]">
-                 Logout
+                  Logout
                 </span>
               </div>
             </Link>

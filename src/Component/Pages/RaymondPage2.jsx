@@ -62,7 +62,7 @@ function RaymondPage2() {
                   <h1 className="text-[18px] md:text-[22px]  font-bold text-[#EC1A3B] md:text-left text-center">
                     Welcome to Raymond Support Desk
                   </h1>
-                  <div className="mt-[62px]  ">
+                  <div className="mt-[20px] md:mt-[62px]  ">
                     <h2 className="text-[#EC1A3B] font-medium text-[15px] text-center md:text-left">
                       Raise a ticked
                     </h2>
@@ -72,7 +72,7 @@ function RaymondPage2() {
                     variants={activeVariant}
                     initial="hidden"
                     animate="visible"
-                    className="mt-[20px] md:mt-[17px]"
+                    className="mt-[16px] md:mt-[17px]"
                   >
                     <h2 className="arrow-shape w-full lg:w-[449px] h-[37px] bg-[#EC1A3B] text-white flex items-center justify-center md:justify-start font-medium text-[15px]  transition-transform duration-300 easy-in-out hover:translate-x-2">
                       <span className="px-0 md:px-4 font-medium text-[15px] ">
@@ -87,7 +87,7 @@ function RaymondPage2() {
                 <div className=" flex flex-col gap-[16px] md:gap-[26px]">
                   {/* Single Ticket Card */}
                   <div className="">
-                    <div className="mt-[4px] md:mt-[26px] ">
+                    <div className="mt-[10px] md:mt-[26px] ">
                       <h1 className="text-[#EC1A3B] font-bold text-[22px] text-center md:text-left">
                         Raised ticket ( 09 )
                       </h1>
